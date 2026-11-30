@@ -95,6 +95,10 @@
   .check input{ margin-top:3px; width:18px; height:18px; flex:none; accent-color:var(--g); }
   .check a{ color:var(--gd); }
   .err{ display:none; background:#fdecea; color:#a5281b; padding:12px 14px; border-radius:8px; font-size:.92rem; margin-bottom:14px; }
+  .feld.fehlt input{ border-color:#c0392b; background:#fff6f5; }
+  .feld.fehlt label{ color:#a5281b; }
+  .check.fehlt{ background:#fdecea; border:1.5px solid #c0392b; border-radius:8px; padding:8px 10px; color:#a5281b; }
+  .skip{ display:block; width:100%; background:none; border:0; color:var(--gr); font:inherit; font-size:.9rem; text-decoration:underline; cursor:pointer; padding:12px 4px 2px; }
   .box .btn{ width:100%; font-size:1.1rem; padding:18px; }
   .hinweis{ text-align:center; font-size:.72rem; line-height:1.4; color:#9a958a; margin-top:10px; }
   .danke{ display:none; text-align:center; }
@@ -162,7 +166,7 @@
     <form id="form" novalidate>
       <div class="fort"><span id="stepTxt">Frage 1 von 2</span><div class="bar"><i id="prog" style="width:33%"></i></div></div>
       <div class="step aktiv" data-step="1">
-        <div class="frage">Was planen Sie?<small>1 Klick – damit wir Ihnen das Passende zeigen</small></div>
+        <div class="frage">Was planen Sie?<small>Nur 2 kurze Fragen – dann erhalten Sie Ihren Ratgeber</small></div>
         <div class="wahl auto">
           <input type="radio" name="ziel" id="z-tds" value="tds"><label for="z-tds"><img src="bilder/td-1-s.webp" alt="" loading="lazy"><span>Terrassendach</span></label>
           <input type="radio" name="ziel" id="z-kwg" value="kwg"><label for="z-kwg"><img src="bilder/kaltwintergarten-1-s.webp" alt="" loading="lazy"><span>Kaltwintergarten</span></label>
@@ -172,6 +176,7 @@
           <input type="radio" name="ziel" id="z-markise" value="markise"><label for="z-markise"><img src="bilder/markise-unterdach-1-s.webp" alt="" loading="lazy"><span>Markise / Beschattung</span></label>
         </div>
         <div class="wahl auto" style="margin-top:10px;grid-template-columns:1fr"><input type="radio" name="ziel" id="ziel-offen" value="offen"><label class="txt" for="ziel-offen"><span>Noch unsicher – erst informieren</span></label></div>
+        <button type="button" class="skip" id="skip">Fragen überspringen – direkt zum Ratgeber →</button>
       </div>
       <div class="step" data-step="2">
         <div class="frage">Wann möchten Sie umsetzen?</div>
@@ -326,11 +331,23 @@
   }
   document.querySelectorAll(".auto input").forEach(function(inp){ inp.addEventListener("click", function(){ var n = +inp.closest(".step").dataset.step; setTimeout(function(){ geheZu(n + 1); }, 240); }); });
   document.querySelectorAll(".zurueck").forEach(function(b){ b.addEventListener("click", function(){ if (schritt > 1) geheZu(schritt - 1); }); });
+  $("skip").addEventListener("click", function(){ track("quiz-uebersprungen"); geheZu(3); });
+  ["fName","fNach","fMail","fOrt"].forEach(function(id){ $(id).addEventListener("input", function(){ $(id).closest(".feld").classList.remove("fehlt"); }); });
+  $("fOk").addEventListener("change", function(){ $("fOk").closest(".check").classList.remove("fehlt"); });
 
   $("form").addEventListener("submit", function(ev){
     ev.preventDefault();
     var vor = $("fName").value.trim(), nach = $("fNach").value.trim(), name = (vor + " " + nach).trim(), mail = $("fMail").value.trim(), ort = $("fOrt").value.trim(), tel = $("fTel").value.trim();
-    if (!vor || !nach ||!/.+@.+\..+/.test(mail) || !ort || !$("fOk").checked){ $("err").style.display = "block"; track("formular-unvollstaendig"); return; }
+    var fehlt = [], FN = { fName:"Vorname", fNach:"Nachname", fMail:"E-Mail", fOrt:"PLZ / Ort" };
+    [["fName", !!vor], ["fNach", !!nach], ["fMail", /.+@.+\..+/.test(mail)], ["fOrt", !!ort]].forEach(function(f){ $(f[0]).closest(".feld").classList.toggle("fehlt", !f[1]); if (!f[1]) fehlt.push(f[0]); });
+    $("fOk").closest(".check").classList.toggle("fehlt", !$("fOk").checked); if (!$("fOk").checked) fehlt.push("fOk");
+    if (fehlt.length){
+      var t = fehlt.filter(function(k){ return FN[k]; }).map(function(k){ return FN[k]; });
+      $("err").textContent = (t.length ? "Bitte noch ausfüllen: " + t.join(", ") + "." : "") + (fehlt.indexOf("fOk") > -1 ? (t.length ? " " : "") + "Bitte das Häkchen beim Datenschutz setzen." : "");
+      $("err").style.display = "block"; track("formular-unvollstaendig"); track("formular-fehlt-" + fehlt.join("+"));
+      try{ var erst = $(fehlt[0]); erst.scrollIntoView({ behavior:"smooth", block:"center" }); if (fehlt[0] !== "fOk") erst.focus({ preventScroll:true }); }catch(e){}
+      return;
+    }
     $("err").style.display = "none";
     if ($("hp").value){ fertig(); return; }
     var btn = $("send"); btn.disabled = true; btn.textContent = "Einen Moment …";
