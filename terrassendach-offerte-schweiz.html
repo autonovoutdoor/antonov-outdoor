@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terrassenüberdachung nach Mass – Festpreis-Offerte für die Schweiz | Antonov Outdoor</title>
+<meta name="description" content="Terrassendach, Sitzplatzüberdachung, Kaltwintergarten und Carport aus Aluminium – nach Mass geplant, geliefert inkl. Verzollung und montiert. Kostenlose Festpreis-Offerte in CHF.">
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#1f2830">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="/bilder/favicon-48.png">
+<link rel="apple-touch-icon" href="/bilder/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  /* Landingpage Google Ads Schweiz: Suchende mit konkretem Kaufwunsch → Offerte-Anfrage */
+  :root{ --g:#c49b2d; --gd:#9a7318; --d:#1f2830; --t:#2a2f33; --gr:#6b7176; --cr:#faf7ef; --li:#e9e4d6; }
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  body{ margin:0; font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif; color:var(--t); background:#fff; -webkit-font-smoothing:antialiased; }
+  h1,h2,h3{ font-family:'Barlow Condensed','Inter',sans-serif; color:var(--d); line-height:1.08; margin:0; }
+  img{ max-width:100%; display:block; }
+  .w{ max-width:1120px; margin:0 auto; padding:0 20px; }
+  .kick{ display:inline-block; font-size:.78rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--gd); margin-bottom:10px; }
+  .btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; background:var(--g); color:#fff; font-weight:700; font-size:1.05rem; padding:16px 28px; border-radius:10px; text-decoration:none; border:0; cursor:pointer; box-shadow:0 8px 22px rgba(196,155,45,.35); font-family:inherit; }
+  .btn:hover{ background:var(--gd); }
+  .btn:disabled{ opacity:.6; cursor:wait; }
+  .btn--hell{ background:#fff; color:var(--d); box-shadow:none; border:1.5px solid var(--li); }
+  .btn--hell:hover{ background:var(--cr); }
+
+  .top{ position:absolute; top:0; left:0; right:0; z-index:5; }
+  .top .w{ display:flex; justify-content:space-between; align-items:center; padding-top:16px; padding-bottom:16px; gap:12px; }
+  .top img{ height:46px; width:auto; }
+  .top .kont{ display:flex; gap:10px; }
+  .top a.k{ color:#fff; font-weight:700; text-decoration:none; font-size:.92rem; background:rgba(255,255,255,.12); padding:9px 13px; border-radius:8px; white-space:nowrap; }
+  .top a.k--wa{ background:#25d366; }
+
+  .hero{ position:relative; background:#11171c; color:#fff; overflow:hidden; }
+  .hero::before{ content:""; position:absolute; inset:0; background:url(bilder/td-1.webp) center/cover no-repeat; opacity:.38; }
+  .hero .w{ position:relative; display:grid; grid-template-columns:1fr minmax(0,480px); gap:40px; align-items:center; padding-top:110px; padding-bottom:60px; }
+  .hero h1{ color:#fff; font-size:clamp(2.2rem, 5vw, 3.8rem); font-weight:800; }
+  .hero h1 em{ font-style:normal; color:#f0cf74; }
+  .hero p.sub{ font-size:clamp(1.05rem, 2vw, 1.22rem); line-height:1.55; color:#eee; margin:18px 0 22px; max-width:600px; }
+  .hero ul{ list-style:none; padding:0; margin:0 0 10px; display:grid; gap:8px; font-size:1rem; color:#eee; }
+  .hero ul li::before{ content:"✓ "; color:#f0cf74; font-weight:700; }
+
+  /* Formular */
+  .box{ background:#fff; color:var(--t); border:1px solid var(--li); border-radius:18px; box-shadow:0 30px 70px rgba(0,0,0,.45); padding:24px 22px; }
+  .box h2{ font-size:1.6rem; text-align:center; margin-bottom:4px; }
+  .box .unter{ text-align:center; color:var(--gr); font-size:.9rem; margin:0 0 16px; }
+  .fort{ display:flex; align-items:center; gap:12px; margin:0 0 16px; font-size:.85rem; color:var(--gr); font-weight:600; white-space:nowrap; }
+  .fort .bar{ flex:1; height:6px; background:#efe9da; border-radius:99px; overflow:hidden; }
+  .fort .bar i{ display:block; height:100%; width:50%; background:var(--g); transition:width .3s; }
+  .step{ display:none; } .step.aktiv{ display:block; animation:ein .25s ease; }
+  @keyframes ein{ from{ opacity:0; transform:translateY(6px); } to{ opacity:1; transform:none; } }
+  .wahl{ display:grid; grid-template-columns:repeat(3, 1fr); gap:10px; }
+  .wahl input{ position:absolute; opacity:0; pointer-events:none; }
+  .wahl label{ display:block; border:1.5px solid #dcd6c6; border-radius:12px; overflow:hidden; cursor:pointer; background:#fff; transition:all .15s; text-align:center; }
+  .wahl label img{ width:100%; height:92px; object-fit:cover; }
+  .wahl label span{ display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:56px; padding:6px; font-weight:700; font-size:.9rem; line-height:1.2; }
+  .wahl label span small{ font-weight:500; color:var(--gr); font-size:.76rem; margin-top:3px; }
+  .wahl input:checked + label, .wahl label:hover{ border-color:var(--g); box-shadow:0 0 0 3px rgba(196,155,45,.18); }
+  .anders{ display:block; width:100%; background:none; border:1.5px dashed #dcd6c6; border-radius:10px; color:var(--gr); font:inherit; font-size:.92rem; cursor:pointer; padding:12px; margin-top:10px; }
+  .anders:hover{ border-color:var(--g); color:var(--d); }
+  .zurueck{ background:none; border:0; color:var(--gr); font:inherit; font-size:.92rem; cursor:pointer; padding:10px 4px 0; }
+  .gewaehlt{ display:flex; align-items:center; gap:10px; background:var(--cr); border:1px solid #eadfbf; border-radius:10px; padding:8px 12px; margin-bottom:14px; font-size:.9rem; }
+  .gewaehlt b{ color:var(--d); }
+  .feld{ margin-bottom:12px; }
+  .feld label{ display:block; font-weight:700; font-size:.9rem; color:var(--d); margin-bottom:6px; }
+  .feld label small{ font-weight:400; color:var(--gr); }
+  .feld input, .feld textarea{ width:100%; padding:13px 14px; border:1.5px solid #dcd6c6; border-radius:10px; font:inherit; font-size:1rem; background:#fff; }
+  .feld textarea{ min-height:74px; resize:vertical; line-height:1.45; }
+  .feld input:focus, .feld textarea:focus{ outline:none; border-color:var(--g); box-shadow:0 0 0 3px rgba(196,155,45,.18); }
+  .zwei{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .check{ display:flex; gap:10px; align-items:flex-start; font-size:.84rem; color:var(--gr); line-height:1.5; margin:6px 0 14px; }
+  .check input{ margin-top:3px; width:18px; height:18px; flex:none; accent-color:var(--g); }
+  .check a{ color:var(--gd); }
+  .err{ display:none; background:#fdecea; color:#a5281b; padding:11px 13px; border-radius:8px; font-size:.9rem; margin-bottom:12px; }
+  .feld.fehlt input{ border-color:#c0392b; background:#fff6f5; }
+  .feld.fehlt label{ color:#a5281b; }
+  .check.fehlt{ background:#fdecea; border:1.5px solid #c0392b; border-radius:8px; padding:8px 10px; color:#a5281b; }
+  .box .btn{ width:100%; font-size:1.08rem; padding:17px; }
+  .hinweis{ text-align:center; font-size:.72rem; line-height:1.4; color:#9a958a; margin-top:10px; }
+  .hero .box .oder, .hero .box .unter{ color:#5d6368; }
+  .oder{ text-align:center; font-size:.88rem; color:var(--gr); margin:14px 0 0; }
+  .oder a{ color:var(--d); font-weight:700; }
+  .danke{ display:none; text-align:center; padding:10px 0; }
+  .danke .ok{ width:70px; height:70px; border-radius:50%; background:#e9f6ec; color:#1e8a3a; display:flex; align-items:center; justify-content:center; font-size:2.2rem; margin:0 auto 16px; }
+  .danke h3{ font-size:1.9rem; margin-bottom:10px; }
+  .danke p{ color:var(--gr); line-height:1.6; margin:0 0 16px; }
+  .wa--gross{ display:flex; justify-content:center; width:100%; background:#25d366; color:#fff !important; font-weight:700; font-size:1.05rem; padding:15px; border-radius:10px; text-decoration:none; }
+  .testmodus{ display:none; background:#fff4d6; border:1px dashed #c49b2d; color:#7a5a10; font-size:.85rem; padding:10px 12px; border-radius:8px; margin-bottom:14px; }
+
+  /* Vertrauensleiste */
+  .leiste{ background:var(--d); color:#e7e2d4; }
+  .leiste .w{ display:grid; grid-template-columns:repeat(4, 1fr); gap:16px; padding-top:18px; padding-bottom:18px; font-size:.92rem; text-align:center; }
+  .leiste b{ display:block; color:#f0cf74; font-family:'Barlow Condensed',sans-serif; font-size:1.25rem; letter-spacing:.02em; }
+
+  .sec{ padding:70px 0; }
+  .sec--cr{ background:var(--cr); }
+  .kopf{ text-align:center; max-width:740px; margin:0 auto 38px; }
+  .kopf h2{ font-size:clamp(2rem, 4vw, 2.7rem); font-weight:800; }
+  .kopf p{ color:var(--gr); font-size:1.05rem; line-height:1.6; margin:14px 0 0; }
+
+  /* Produkte mit Preisen */
+  .prod{ display:grid; grid-template-columns:repeat(3, 1fr); gap:22px; }
+  .karte{ background:#fff; border:1px solid var(--li); border-radius:16px; overflow:hidden; display:flex; flex-direction:column; }
+  .karte img{ width:100%; height:210px; object-fit:cover; }
+  .karte .in{ padding:20px 20px 22px; display:flex; flex-direction:column; flex:1; }
+  .karte h3{ font-size:1.6rem; }
+  .karte p{ color:var(--gr); line-height:1.55; font-size:.95rem; margin:8px 0 14px; }
+  .karte ul{ margin:0 0 16px; padding-left:18px; color:var(--t); font-size:.92rem; line-height:1.6; }
+  .preis{ margin-top:auto; border-top:1px solid var(--li); padding-top:14px; }
+  .preis b{ display:block; font-family:'Barlow Condensed',sans-serif; font-size:1.4rem; color:var(--d); }
+  .preis small{ color:var(--gr); font-size:.8rem; line-height:1.4; display:block; }
+  .karte .btn{ margin-top:14px; width:100%; }
+  .preisnote{ max-width:820px; margin:26px auto 0; text-align:center; color:var(--gr); font-size:.9rem; line-height:1.6; }
+
+
+  .ablauf{ display:grid; grid-template-columns:repeat(4, 1fr); gap:18px; counter-reset:n; }
+  .ablauf div{ background:#fff; border:1px solid var(--li); border-radius:14px; padding:22px; position:relative; }
+  .ablauf div::before{ counter-increment:n; content:counter(n); display:flex; align-items:center; justify-content:center; width:38px; height:38px; border-radius:50%; background:var(--g); color:#fff; font-weight:800; margin-bottom:12px; }
+  .ablauf b{ display:block; font-family:'Barlow Condensed',sans-serif; font-size:1.35rem; color:var(--d); margin-bottom:6px; }
+  .ablauf span{ color:var(--gr); font-size:.93rem; line-height:1.55; }
+
+  .galerie{ display:grid; grid-template-columns:repeat(3, 1fr); gap:12px; }
+  .galerie img{ width:100%; height:230px; object-fit:cover; border-radius:12px; }
+
+  .vorteile{ display:grid; grid-template-columns:repeat(3, 1fr); gap:18px; }
+  .vorteile div{ padding:6px 4px; }
+  .vorteile b{ display:block; font-family:'Barlow Condensed',sans-serif; font-size:1.35rem; color:var(--d); margin:8px 0 4px; }
+  .vorteile span{ color:var(--gr); font-size:.93rem; line-height:1.55; }
+  .vorteile i{ font-style:normal; font-size:1.7rem; }
+
+  .faq{ max-width:760px; margin:0 auto; }
+  .faq details{ border-bottom:1px solid var(--li); padding:18px 0; }
+  .faq summary{ cursor:pointer; font-weight:700; color:var(--d); font-size:1.05rem; list-style:none; display:flex; justify-content:space-between; gap:16px; }
+  .faq summary::after{ content:"+"; color:var(--g); font-size:1.4rem; line-height:1; }
+  .faq details[open] summary::after{ content:"–"; }
+  .faq p{ color:var(--gr); line-height:1.6; margin:10px 0 0; }
+  .schluss{ background:var(--d); color:#fff; text-align:center; }
+  .schluss h2{ color:#fff; font-size:clamp(1.9rem, 4vw, 2.6rem); }
+  .schluss p{ color:#cfd3d6; margin:12px auto 24px; max-width:620px; line-height:1.6; }
+  .schluss .reihe{ display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  .foot{ background:#161c21; color:#9aa0a5; text-align:center; padding:30px 20px 90px; font-size:.88rem; line-height:1.7; }
+  .foot a{ color:#c9ccce; margin:0 8px; }
+
+  /* Handy: feste Leiste unten */
+  .mobil{ display:none; position:fixed; left:0; right:0; bottom:0; z-index:20; background:#fff; box-shadow:0 -6px 20px rgba(0,0,0,.12); padding:10px; gap:8px; }
+  .mobil a{ flex:1; text-align:center; padding:13px 6px; border-radius:10px; font-weight:700; text-decoration:none; font-size:.95rem; }
+  .mobil .m1{ background:var(--g); color:#fff; } .mobil .m2{ background:#25d366; color:#fff; } .mobil .m3{ background:#eef0f1; color:var(--d); }
+
+  @media (max-width: 900px){
+    .hero .w{ grid-template-columns:1fr; padding-top:92px; gap:18px; padding-bottom:34px; }
+    .hero p.sub, .hero ul{ display:none; }
+    .hero h1{ font-size:clamp(1.8rem, 7vw, 2.4rem); }
+    .prod, .galerie{ grid-template-columns:1fr; }
+    .ablauf, .leiste .w{ grid-template-columns:1fr 1fr; }
+    .vorteile{ grid-template-columns:1fr 1fr; }
+    .top a.k--tel{ display:none; }
+    .mobil{ display:flex; }
+  }
+  @media (max-width: 560px){
+    .sec{ padding:50px 0; }
+    .zwei{ grid-template-columns:1fr; }
+    .wahl label img{ height:70px; }
+    .wahl label span{ font-size:.84rem; }
+    .box{ padding:20px 14px; }
+    .vorteile{ grid-template-columns:1fr; }
+    .galerie img{ height:200px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top"><div class="w">
+  <a href="index.html"><img src="bilder/logo-weiss.png" alt="Antonov Outdoor" onerror="this.style.display='none'"></a>
+  <div class="kont">
+    <a class="k k--tel" href="tel:+4915679818872" data-cta="tel-kopf">📞 +49 156 79818872</a>
+    <a class="k k--wa" href="https://wa.me/4915679818872" target="_blank" rel="noopener" data-cta="wa-kopf">💬 WhatsApp</a>
+  </div>
+</div></header>
+
+<section class="hero"><div class="w">
+  <div>
+    <span class="kick" style="color:#f0cf74">Für die ganze Deutschschweiz · AG · ZH · BS · BL · SO · SH · TG · LU</span>
+    <h1>Terrassenüberdachung nach Mass – <em>mit Festpreis-Offerte in CHF</em></h1>
+    <p class="sub">Terrassendach, Sitzplatzüberdachung, Kaltwintergarten oder Carport aus Aluminium: Wir planen, liefern inkl. Verzollung und montieren mit unserem eigenen Team. Sie erhalten eine verbindliche Offerte – ohne versteckte Kosten.</p>
+    <ul>
+      <li>Aluminium-Profile aus deutscher Fertigung, nach Mass gefertigt</li>
+      <li>Lieferung inkl. Verzollung und Montage aus einer Hand</li>
+      <li>10 Jahre Garantie auf die Beschichtung der Aluminium-Profile</li>
+      <li>Kostenlose Beratung und Planung in 3D</li>
+    </ul>
+  </div>
+
+  <div class="box" id="wrap">
+    <div class="testmodus" id="testmodus">Testmodus: Auf dieser Vorschau werden keine Anfragen gesendet und keine Daten gespeichert.</div>
+    <form id="form" novalidate>
+      <h2>Kostenlose Offerte anfordern</h2>
+      <p class="unter">Kostenlos · unverbindlich · persönliche Rückmeldung</p>
+      <div class="fort"><span id="stepTxt">Schritt 1 von 2</span><div class="bar"><i id="prog"></i></div></div>
+
+      <div class="step aktiv" data-step="1">
+        <div class="wahl">
+          <input type="radio" name="produkt" id="p-tds" value="tds"><label for="p-tds"><img src="bilder/td-1-s.webp" alt=""><span>Terrassendach<small>Glas oder Polycarbonat</small></span></label>
+          <input type="radio" name="produkt" id="p-kwg" value="kwg"><label for="p-kwg"><img src="bilder/kaltwintergarten-1-s.webp" alt=""><span>Kaltwintergarten<small>mit Glas-Schiebewänden</small></span></label>
+          <input type="radio" name="produkt" id="p-carport" value="carport"><label for="p-carport"><img src="bilder/carport-1-s.webp" alt=""><span>Carport<small>Einzel oder Doppel</small></span></label>
+        </div>
+        <button type="button" class="anders" id="anders">Etwas anderes / noch unsicher →</button>
+      </div>
+
+      <div class="step" data-step="2">
+        <div class="gewaehlt">Ihre Wahl: <b id="wahlName">Terrassendach</b></div>
+        <div class="zwei">
+          <div class="feld"><label for="fName">Vor- und Nachname</label><input type="text" id="fName" autocomplete="name"></div>
+          <div class="feld"><label for="fOrt">PLZ / Ort</label><input type="text" id="fOrt" autocomplete="postal-code" placeholder="z. B. 5400 Baden"></div>
+        </div>
+        <div class="zwei">
+          <div class="feld"><label for="fTel">Telefon</label><input type="tel" id="fTel" autocomplete="tel" inputmode="tel" placeholder="für kurze Rückfragen"></div>
+          <div class="feld"><label for="fMail">E-Mail</label><input type="email" id="fMail" autocomplete="email" inputmode="email" placeholder="für Ihre Offerte"></div>
+        </div>
+        <div class="feld"><label for="fMass">Ungefähre Masse <small>(freiwillig)</small></label><input type="text" id="fMass" placeholder="z. B. 5 × 3,5 m – oder «weiss ich noch nicht»"></div>
+        <div class="feld"><label for="fMsg">Ihre Nachricht <small>(freiwillig)</small></label><textarea id="fMsg" maxlength="1500" placeholder="z. B. Glas oder Polycarbonat, Wandanschluss, Schiebewände, gewünschter Zeitpunkt"></textarea></div>
+        <input type="text" id="hp" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+        <label class="check"><input type="checkbox" id="fOk"><span>Ich bin einverstanden, dass Antonov Outdoor meine Angaben speichert, um mir eine Offerte zu erstellen und mich dazu zu kontaktieren. Widerruf jederzeit möglich. <a href="datenschutz.html" target="_blank">Datenschutz</a></span></label>
+        <div class="err" id="err"></div>
+        <button type="submit" class="btn" id="send">Kostenlose Offerte anfordern</button>
+        <div class="hinweis">Mit dem Absenden wird die Anfrage zur Erfolgsmessung unserer Werbung an Google übermittelt.</div>
+        <button type="button" class="zurueck" id="zurueck">← andere Auswahl</button>
+      </div>
+      <p class="oder">Lieber direkt? <a href="tel:+4915679818872" data-cta="tel-form">Anrufen</a> oder <a href="https://wa.me/4915679818872" target="_blank" rel="noopener" data-cta="wa-form">WhatsApp</a></p>
+    </form>
+
+    <div class="danke" id="danke">
+      <div class="ok">✓</div>
+      <h3>Vielen Dank für Ihre Anfrage!</h3>
+      <p>Wir melden uns schnellstmöglich persönlich bei Ihnen, um die Details kurz zu besprechen.</p>
+      <p><b>Schneller geht es mit Fotos:</b> Schicken Sie uns ein paar Bilder Ihrer Terrasse bzw. Ihres Stellplatzes per WhatsApp – dann können wir Ihre Offerte noch genauer vorbereiten.</p>
+      <a class="wa--gross" id="wa" href="https://wa.me/4915679818872" target="_blank" rel="noopener">💬 Fotos per WhatsApp senden</a>
+    </div>
+  </div>
+</div></section>
+
+<div class="leiste"><div class="w">
+  <div><b>Festpreis in CHF</b>verbindliche Offerte</div>
+  <div><b>inkl. Verzollung</b>Lieferung bis zu Ihnen</div>
+  <div><b>Eigene Montage</b>alles aus einer Hand</div>
+  <div><b>10 Jahre Garantie</b>auf die Alu-Beschichtung</div>
+</div></div>
+
+<section class="sec sec--cr" id="produkte"><div class="w">
+  <div class="kopf">
+    <span class="kick">Unsere Lösungen</span>
+    <h2>Was dürfen wir für Sie bauen?</h2>
+    <p>Alle Systeme werden nach Ihren Massen gefertigt – in Anthrazit, Weiss oder einer Farbe Ihrer Wahl.</p>
+  </div>
+  <div class="prod">
+    <div class="karte">
+      <img src="bilder/td-2.webp" alt="Terrassendach aus Aluminium mit Glas" loading="lazy">
+      <div class="in">
+        <h3>Terrassendach / Sitzplatzüberdachung</h3>
+        <p>Der Klassiker für Sitzplatz und Terrasse – mit Wandanschluss oder freistehend.</p>
+        <ul><li>VSG-Sicherheitsglas klar oder opal, oder Polycarbonat</li><li>Integrierte Regenrinne, LED und Markise möglich</li><li>Auf Wunsch mit Glas-Schiebewänden erweiterbar</li></ul>
+        <div class="preis"><b>Festpreis nach Aufmass</b><small>Offerte in CHF inkl. Lieferung, Verzollung und Montage</small></div>
+        <a class="btn" href="#wrap" data-wahl="tds">Offerte anfordern</a>
+      </div>
+    </div>
+    <div class="karte">
+      <img src="bilder/kaltwintergarten-1.webp" alt="Kaltwintergarten mit Glas-Schiebewänden" loading="lazy">
+      <div class="in">
+        <h3>Kaltwintergarten</h3>
+        <p>Terrassendach mit Glas-Schiebewänden – geschützt vor Wind und Regen, fast das ganze Jahr draussen sitzen.</p>
+        <ul><li>Rahmenlose Glas-Schiebewände, einfach zu öffnen</li><li>Front, Seiten oder rundum verglast</li><li>Auch als Nachrüstung zu einem bestehenden Dach</li></ul>
+        <div class="preis"><b>Festpreis nach Aufmass</b><small>Offerte in CHF inkl. Lieferung, Verzollung und Montage</small></div>
+        <a class="btn" href="#wrap" data-wahl="kwg">Offerte anfordern</a>
+      </div>
+    </div>
+    <div class="karte">
+      <img src="bilder/carport-2.webp" alt="Carport aus Aluminium mit Flachdach" loading="lazy">
+      <div class="in">
+        <h3>Carport aus Aluminium</h3>
+        <p>Moderner Flachdach-Carport – wartungsfrei, rostfrei und passend zu Ihrem Haus.</p>
+        <ul><li>Einzel- und Doppelcarport, auch Sondergrössen</li><li>Integrierte Entwässerung</li><li>Optional Seitenwände und Geräteraum</li></ul>
+        <div class="preis"><b>Festpreis nach Aufmass</b><small>Offerte in CHF inkl. Lieferung, Verzollung und Montage</small></div>
+        <a class="btn" href="#wrap" data-wahl="carport">Offerte anfordern</a>
+      </div>
+    </div>
+  </div>
+  <p class="preisnote">Jedes Projekt ist anders – deshalb erhalten Sie von uns keinen Pauschalpreis, sondern eine verbindliche Festpreis-Offerte für genau Ihre Masse und Wünsche.</p>
+</div></section>
+
+<section class="sec sec--cr" id="ablauf"><div class="w">
+  <div class="kopf"><span class="kick">So einfach geht's</span><h2>In 4 Schritten zu Ihrem neuen Dach</h2></div>
+  <div class="ablauf">
+    <div><b>Anfrage</b><span>Formular ausfüllen, anrufen oder Fotos per WhatsApp schicken.</span></div>
+    <div><b>Beratung &amp; Planung</b><span>Wir besprechen Ihre Wünsche und planen Ihr Projekt – auf Wunsch in 3D.</span></div>
+    <div><b>Festpreis-Offerte</b><span>Nach dem Aufmass erhalten Sie Ihre verbindliche Offerte in CHF.</span></div>
+    <div><b>Lieferung &amp; Montage</b><span>Wir liefern inkl. Verzollung und montieren mit unserem eigenen Team.</span></div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="w">
+  <div class="kopf"><span class="kick">Einblicke</span><h2>Terrassendächer, Kaltwintergärten &amp; Carports</h2></div>
+  <div class="galerie">
+    <img src="bilder/projekt-opalglas-1.webp" alt="Terrassendach mit Opalglas" loading="lazy">
+    <img src="bilder/kaltwintergarten-3.webp" alt="Kaltwintergarten" loading="lazy">
+    <img src="bilder/carport-3.webp" alt="Aluminium-Carport" loading="lazy">
+    <img src="bilder/td-3.webp" alt="Terrassenüberdachung" loading="lazy">
+    <img src="bilder/kaltwintergarten-4.webp" alt="Glas-Schiebewände am Terrassendach" loading="lazy">
+    <img src="bilder/td-4.webp" alt="Sitzplatzüberdachung aus Aluminium" loading="lazy">
+  </div>
+</div></section>
+
+<section class="sec sec--cr"><div class="w">
+  <div class="kopf"><span class="kick">Warum Antonov Outdoor</span><h2>Direkt an der Grenze – für Sie in der Schweiz da</h2></div>
+  <div class="vorteile">
+    <div><i>📍</i><b>Kurze Wege</b><span>Unser Standort in Waldshut-Tiengen liegt direkt an der Schweizer Grenze – wir sind schnell bei Ihnen vor Ort.</span></div>
+    <div><i>💰</i><b>Fairer Festpreis</b><span>Klare Offerte in CHF inkl. Lieferung, Verzollung und Montage – keine Überraschungen.</span></div>
+    <div><i>🛠️</i><b>Alles aus einer Hand</b><span>Beratung, Aufmass, Lieferung und Montage durch unser eigenes Team.</span></div>
+    <div><i>🧊</i><b>Planung in 3D</b><span>Sie sehen Ihr neues Dach, bevor es gebaut wird.</span></div>
+    <div><i>🏗️</i><b>Hilfe beim Baugesuch</b><span>Sie erhalten von uns die Pläne und technischen Unterlagen für Ihre Gemeinde.</span></div>
+    <div><i>🛡️</i><b>Garantie</b><span>10 Jahre auf die Beschichtung der Aluminium-Profile, 5 Jahre auf Elektrobauteile, 2 Jahre auf Markisen.</span></div>
+  </div>
+</div></section>
+
+<section class="sec" id="faq"><div class="w">
+  <div class="kopf"><span class="kick">Häufige Fragen</span><h2>Gut zu wissen</h2></div>
+  <div class="faq">
+    <details><summary>In welchen Regionen montieren Sie?</summary><p>In der ganzen Deutschschweiz nahe der Grenze – unter anderem in den Kantonen Aargau, Zürich, Basel-Stadt, Basel-Landschaft, Solothurn, Schaffhausen, Thurgau und Luzern. Fragen Sie uns einfach an.</p></details>
+    <details><summary>Ist die Offerte kostenlos?</summary><p>Ja. Beratung, Planung und Offerte sind kostenlos und unverbindlich.</p></details>
+    <details><summary>Was ist im Preis enthalten?</summary><p>In Ihrer Offerte stehen Material, Montage sowie Lieferung inkl. Verzollung und die Schweizer MWST übersichtlich aufgelistet. Sie erhalten einen Festpreis – ohne versteckte Kosten.</p></details>
+    <details><summary>Muss ich mich um den Zoll kümmern?</summary><p>Nein. Die Lieferung inkl. Verzollung übernehmen wir für Sie.</p></details>
+    <details><summary>Brauche ich eine Baubewilligung?</summary><p>In der Schweiz in der Regel ja – das genaue Verfahren hängt von Kanton und Gemeinde ab. Wir erstellen Ihnen die nötigen Pläne und technischen Unterlagen für Ihr Baugesuch. Massgebend sind die Vorgaben Ihrer Gemeinde.</p></details>
+    <details><summary>Wie lange dauert es bis zur Montage?</summary><p>Das hängt von Produkt und Saison ab. Den voraussichtlichen Liefer- und Montagetermin nennen wir Ihnen mit der Offerte. Für eine Montage im Frühling lohnt es sich, früh anzufragen.</p></details>
+  </div>
+</div></section>
+
+<section class="sec schluss"><div class="w">
+  <h2>Bereit für Ihr neues Terrassendach?</h2>
+  <p>Fordern Sie jetzt Ihre kostenlose Festpreis-Offerte an – oder rufen Sie uns direkt an.</p>
+  <div class="reihe">
+    <a class="btn" href="#wrap" data-cta="schluss">Offerte anfordern</a>
+    <a class="btn btn--hell" href="tel:+4915679818872" data-cta="tel-schluss">📞 +49 156 79818872</a>
+  </div>
+</div></section>
+
+<footer class="foot">
+  Antonov Outdoor · Bloisstraße 49 · 79761 Waldshut-Tiengen · Deutschland<br>
+  <a href="impressum.html">Impressum</a> <a href="datenschutz.html">Datenschutz</a> <a href="index.html">Website</a>
+</footer>
+
+<div class="mobil">
+  <a class="m1" href="#wrap" data-cta="mobil-offerte">Offerte</a>
+  <a class="m2" href="https://wa.me/4915679818872" target="_blank" rel="noopener" data-cta="mobil-wa">WhatsApp</a>
+  <a class="m3" href="tel:+4915679818872" data-cta="mobil-tel">Anrufen</a>
+</div>
+
+<script>
+(function(){
+  // Live nur auf der echten Domain – lokal/Vorschau = Testmodus (nichts wird gesendet)
+  var LIVE = /(^|\.)antonov-outdoor\.de$/.test(location.hostname);
+  var GADS_ID = "AW-18390033754";
+  var GADS_LABEL = "AW-18390033754/5snrCK3O1ewcENrKhsFE";
+  var WEB3FORMS_KEY = "b26a6983-d43b-4a05-908c-f5ba56350c48";
+  var SUPA_URL = "https://nrpwbbepwuauikqpcvxz.supabase.co";
+  var SUPA_ANON = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5ycHdiYmVwd3VhdWlrcXBjdnh6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODYyMTA3NDIsImV4cCI6MjEwMTc4Njc0Mn0.1ds84MnzcWvSTH4XkTZuGuvU6Uc9XZKiAJzWPOYimjQ";
+  var KAMPAGNE = "lp-ch-google-offerte";
+  var $ = function(id){ return document.getElementById(id); };
+  var q; try{ q = new URLSearchParams(location.search); }catch(e){ q = { get:function(){ return null; } }; }
+  var GCLID = q.get("gclid") || q.get("gbraid") || q.get("wbraid") || "";
+  var UTM = { source:q.get("utm_source")||(GCLID ? "google" : "direkt"), medium:q.get("utm_medium")||(GCLID ? "cpc" : ""), campaign:q.get("utm_campaign")||KAMPAGNE, content:q.get("utm_content")||"", term:q.get("utm_term")||"" };
+  if (!LIVE) $("testmodus").style.display = "block";
+
+  // Google-Tag erst nach dem Absenden laden (Einwilligung per Hinweis am Absende-Button), dann Conversion senden
+  function gadsConversion(){
+    try{
+      if (!window.gtag){
+        var s = document.createElement("script"); s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + GADS_ID; document.head.appendChild(s);
+        window.dataLayer = window.dataLayer || []; window.gtag = function(){ window.dataLayer.push(arguments); };
+        window.gtag("js", new Date()); window.gtag("config", GADS_ID);
+      }
+      window.gtag("event", "conversion", { send_to:GADS_LABEL });
+    }catch(e){}
+  }
+
+  var NAMEN = { tds:"Terrassendach / Sitzplatzüberdachung", kwg:"Kaltwintergarten", carport:"Carport", offen:"Etwas anderes / noch unsicher" };
+  var SID = Math.random().toString(36).slice(2, 10) + Date.now().toString(36);
+  var produkt = null;
+  function rpc(name, body){ return fetch(SUPA_URL + "/rest/v1/rpc/" + name, { method:"POST", keepalive:true, headers:{ "Content-Type":"application/json", "apikey":SUPA_ANON, "Authorization":"Bearer " + SUPA_ANON }, body:JSON.stringify(body) }); }
+  function track(schritt){
+    if (!LIVE){ console.log("[Test] Schritt:", schritt); return; }
+    try{ rpc("funnel_event", { p_session:SID, p_schritt:"lp-" + schritt, p_quelle:UTM.source, p_kampagne:UTM.campaign, p_produkt:produkt, p_mobil:matchMedia("(max-width: 700px)").matches }).catch(function(){}); }catch(e){}
+  }
+  track("geladen");
+  document.querySelectorAll("[data-cta]").forEach(function(a){ a.addEventListener("click", function(){ track("klick-" + a.dataset.cta); }); });
+  if ("IntersectionObserver" in window){ var gesehen = false; new IntersectionObserver(function(e){ if (e[0].isIntersecting && !gesehen){ gesehen = true; track("formular-sichtbar"); } }, { threshold:.3 }).observe($("wrap")); }
+
+  function geheZu(n){
+    document.querySelectorAll(".step").forEach(function(el){ el.classList.toggle("aktiv", +el.dataset.step === n); });
+    $("prog").style.width = (n === 1 ? 50 : 100) + "%";
+    $("stepTxt").textContent = n === 1 ? "Schritt 1 von 2 – Was planen Sie?" : "Schritt 2 von 2 – Ihre Angaben";
+    if (n === 2) $("wahlName").textContent = NAMEN[produkt] || NAMEN.offen;
+    track("schritt-" + n);
+  }
+  function waehle(p){ produkt = p; var r = $("p-" + p); if (r) r.checked = true; geheZu(2); }
+  geheZu(1);
+  document.querySelectorAll('input[name="produkt"]').forEach(function(inp){ inp.addEventListener("click", function(){ produkt = inp.value; setTimeout(function(){ geheZu(2); }, 220); }); });
+  $("anders").addEventListener("click", function(){ produkt = "offen"; document.querySelectorAll('input[name="produkt"]').forEach(function(i){ i.checked = false; }); geheZu(2); });
+  $("zurueck").addEventListener("click", function(){ geheZu(1); });
+  document.querySelectorAll("[data-wahl]").forEach(function(a){ a.addEventListener("click", function(){ track("klick-karte-" + a.dataset.wahl); waehle(a.dataset.wahl); }); });
+  ["fName","fOrt","fTel","fMail"].forEach(function(id){ $(id).addEventListener("input", function(){ $(id).closest(".feld").classList.remove("fehlt"); }); });
+  $("fOk").addEventListener("change", function(){ $("fOk").closest(".check").classList.remove("fehlt"); });
+
+  $("form").addEventListener("submit", function(ev){
+    ev.preventDefault();
+    var name = $("fName").value.trim(), ort = $("fOrt").value.trim(), tel = $("fTel").value.trim(), mail = $("fMail").value.trim(), mass = $("fMass").value.trim(), msg = $("fMsg").value.trim();
+    var fehlt = [], FN = { fName:"Name", fOrt:"PLZ / Ort", fTel:"Telefon", fMail:"E-Mail" };
+    [["fName", name.length > 1], ["fOrt", !!ort], ["fTel", tel.replace(/\D/g, "").length >= 9], ["fMail", /.+@.+\..+/.test(mail)]].forEach(function(f){ $(f[0]).closest(".feld").classList.toggle("fehlt", !f[1]); if (!f[1]) fehlt.push(f[0]); });
+    $("fOk").closest(".check").classList.toggle("fehlt", !$("fOk").checked); if (!$("fOk").checked) fehlt.push("fOk");
+    if (fehlt.length){
+      var t = fehlt.filter(function(k){ return FN[k]; }).map(function(k){ return FN[k]; });
+      $("err").textContent = (t.length ? "Bitte noch ausfüllen: " + t.join(", ") + "." : "") + (fehlt.indexOf("fOk") > -1 ? (t.length ? " " : "") + "Bitte das Häkchen beim Datenschutz setzen." : "");
+      $("err").style.display = "block"; track("formular-unvollstaendig"); track("formular-fehlt-" + fehlt.join("+"));
+      try{ var erst = $(fehlt[0]); erst.scrollIntoView({ behavior:"smooth", block:"center" }); if (fehlt[0] !== "fOk") erst.focus({ preventScroll:true }); }catch(e){}
+      return;
+    }
+    $("err").style.display = "none";
+    if ($("hp").value){ fertig(false); return; }
+    var btn = $("send"); btn.disabled = true; btn.textContent = "Einen Moment …";
+    track("absenden");
+    var plan = NAMEN[produkt] || NAMEN.offen;
+    var notiz = "Google-Offerte Schweiz · Produkt: " + plan + " · Masse: " + (mass || "-") + " · PLZ/Ort " + ort + (UTM.term ? " · Suchbegriff: " + UTM.term : "") + (GCLID ? " · gclid " + GCLID : "") + (msg ? " · Nachricht: " + msg : "");
+
+    if (!LIVE){ console.log("[Test] Anfrage NICHT gesendet:", { name:name, mail:mail, tel:tel, ort:ort, notiz:notiz }); setTimeout(function(){ fertig(false); }, 400); return; }
+
+    // 1) Antonov Base (Leads) – löst KEINE automatische Ratgeber-Mail aus (andere Landingpage)
+    try{
+      var basis = { p_name:name, p_telefon:tel, p_email:mail, p_montageart:null, p_breite:null, p_tiefe:null, p_eindeckung:null, p_zeitpunkt:null,
+        p_source:UTM.source, p_medium:UTM.medium, p_campaign:UTM.campaign, p_content:UTM.content, p_term:UTM.term, p_landing_page:location.pathname, p_referrer:document.referrer || null };
+      rpc("submit_lead", Object.assign({}, basis, { p_notes:notiz })).then(function(r){ if (!r.ok) return rpc("submit_lead", basis); }).catch(function(){ rpc("submit_lead", basis).catch(function(){}); });
+    }catch(e){}
+    // 2) Mail an uns (Web3Forms)
+    var payload = { access_key:WEB3FORMS_KEY, botcheck:"", subject:"🔍 Google-Anfrage CH – " + plan + " – " + name + " – " + ort, from_name:"Antonov Outdoor – Google Offerte Schweiz",
+      name:name, email:mail, replyto:mail, phone:tel,
+      message:["OFFERTE-ANFRAGE SCHWEIZ (Google Ads)", "Name: " + name, "E-Mail: " + mail, "Telefon: " + tel, "PLZ / Ort: " + ort, "Produkt: " + plan, "Masse: " + (mass || "-"), "", "Nachricht: " + (msg || "-"), "", "Suchbegriff: " + (UTM.term || "-"), "Quelle: " + UTM.source + " / " + UTM.campaign + (GCLID ? " / gclid " + GCLID : "")].join("\n") };
+    var mailOk = fetch("https://api.web3forms.com/submit", { method:"POST", keepalive:true, headers:{ "Content-Type":"application/json", "Accept":"application/json" }, body:JSON.stringify(payload) }).then(function(r){ track(r.ok ? "mail-ok" : "mail-fehler-" + r.status); }).catch(function(){ track("mail-fehler-netz"); });
+    track("gesendet");
+    var fertigGemacht = false; function weiter(){ if (!fertigGemacht){ fertigGemacht = true; fertig(true); } }
+    mailOk.then(weiter); setTimeout(weiter, 4000);
+  });
+
+  function fertig(echt){
+    $("form").style.display = "none"; $("danke").style.display = "block";
+    $("wa").href = "https://wa.me/4915679818872?text=" + encodeURIComponent("Guten Tag, ich habe soeben eine Offerte angefragt" + (produkt && produkt !== "offen" ? " (" + NAMEN[produkt] + ")" : "") + ". Hier ein paar Fotos:");
+    if (echt) gadsConversion();
+    try{ $("wrap").scrollIntoView({ behavior:"smooth", block:"start" }); }catch(e){}
+  }
+  $("wa").addEventListener("click", function(){ track("whatsapp-danke"); });
+})();
+</script>
+</body>
+</html>
